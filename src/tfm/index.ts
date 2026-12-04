@@ -502,7 +502,7 @@ class TFMParser {
 
     // Read the character information table
     read_characters() {
-        for (let c = this.smallest_character_code; c < this.largest_character_code; ++c) {
+        for (let c = this.smallest_character_code; c <= this.largest_character_code; ++c) {
             this.process_char(c);
         }
     }
